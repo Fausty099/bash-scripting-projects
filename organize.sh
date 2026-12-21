@@ -34,4 +34,4 @@ for file in *; do
    mv "$file" "$dest/"
    echo "Moved: $file -> $dest/"
 done
-echo "Done organizing '$TARGET_DIR'."
+echo  "Done organizing '$TARGET_DIR'."
