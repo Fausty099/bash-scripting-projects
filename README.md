@@ -1,5 +1,5 @@
 #Random bash scripts
 ..lllllllllllll
 ..........
-'''''
+''
 '
