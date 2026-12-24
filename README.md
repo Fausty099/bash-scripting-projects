@@ -1,5 +1,3 @@
 #Random bash scripts
 ..lllllllllllll
 ..........
-''
-'
