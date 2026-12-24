@@ -1,6 +1,4 @@
 #Random bash scripts
 .............
 mmkihinltt
-mmm''''''
-liutujn
-
+mmm''''
